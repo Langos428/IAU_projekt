@@ -16,3 +16,4 @@ jupyterlab
 notebook
 wandb
 category-encoders
+nltk
